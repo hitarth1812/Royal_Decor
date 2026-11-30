@@ -46,7 +46,7 @@ Both appear together in the footer, the contact page and the showroom page,
 rendered from the `phoneNumbers` array at the bottom of the file — add, reorder
 or remove an entry there and all three pages follow.
 
-### ⚠ Values still to confirm
+### Values still to confirm
 
 Search `NEEDS CONFIRMATION` in `siteConfig.js`. As of the last update:
 
